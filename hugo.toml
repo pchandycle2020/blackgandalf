@@ -1,0 +1,35 @@
+baseURL = "http://localhost:1313/"
+languageCode = "en-us"
+title = "BlackGandalf"
+theme = "blackgandalf"
+
+[params]
+  description = "Physics, math, tech, and the Free Physics Road."
+  author = "Charley Bach"
+
+[menu]
+
+  [[menu.main]]
+    name = "Home"
+    url  = "/"
+    weight = 1
+
+  [[menu.main]]
+    name = "Free Physics Road"
+    url  = "/free-physics-road/"
+    weight = 2
+
+  [[menu.main]]
+    name = "Tools"
+    url  = "/tools/"
+    weight = 3
+
+  [[menu.main]]
+    name = "Projects"
+    url  = "/projects/"
+    weight = 4
+
+  [[menu.main]]
+    name = "About"
+    url  = "/about/"
+    weight = 5

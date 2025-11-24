@@ -1,0 +1,51 @@
+body {
+  background-color: #101010;
+  color: #E2E2E2;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  margin: 0;
+  line-height: 1.65;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #F0F0F0;
+}
+
+/* Links */
+a { color: #1E90FF; }
+a:visited { color: #9370DB; }
+
+/* Layout */
+.post-container {
+  max-width: 760px;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+/* Banner */
+.site-banner {
+  padding: 2rem 1rem;
+  background: #181818;
+  border-bottom: 1px solid #202020;
+}
+.site-title {
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: #fff;
+}
+.site-subtitle {
+  color: #aaa;
+  margin-top: .5rem;
+}
+.main-nav a {
+  margin-right: 1.25rem;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid #181818;
+  color: #888;
+}

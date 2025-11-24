@@ -1,0 +1,8 @@
+name = "BlackGandalf"
+license = "MIT"
+description = "Dark minimal theme for long-form physics and technical writing."
+min_version = "0.120.0"
+
+[author]
+  name = "Charley Bach"
+

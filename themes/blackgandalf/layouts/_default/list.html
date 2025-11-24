@@ -1,0 +1,18 @@
+{{ define "title" }}{{ .Title }} | {{ .Site.Title }}{{ end }}
+
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+
+{{ if .Content }}
+  <div class="section-intro">{{ .Content }}</div>
+{{ end }}
+
+<ul class="post-list">
+  {{ range .Pages.ByDate.Reverse }}
+    <li>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <span class="post-list-date">{{ .Date.Format "Jan 2, 2006" }}</span>
+    </li>
+  {{ end }}
+</ul>
+{{ end }}
